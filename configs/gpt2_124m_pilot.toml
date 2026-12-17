@@ -1,0 +1,37 @@
+# PROVIDED — Module 15. The pilot: the real 124M model and
+# recipe, but only 100 steps, on the laptop's 20M-token FineWeb-Edu sample (Module 10 §13), to
+# measure speed and memory on the training machine. 100 steps read 52M tokens, so the loader wraps
+# around the 18M training tokens; that is fine, the loss is not the point here.
+# Run with:  uv run python -m mygpt_support.train_entry --config configs/gpt2_124m_pilot.toml
+data_dir = "data/fineweb_edu_20M"
+out_dir = "checkpoints/pilot"
+log_dir = "logs/pilot"
+device = "cuda"
+
+B = 16                     # the pilot tries 16, 32, 64 with --B (Module 15 §4)
+T = 1024
+total_batch_size = 524288  # 2**19, as in the real run, so tok/s is measured on the real step
+max_steps = 100
+warmup_steps = 10
+max_lr = 6e-4
+min_lr = 6e-5
+weight_decay = 0.1
+betas = [0.9, 0.95]
+grad_clip = 1.0
+
+eval_interval = 50
+eval_batches = 20
+log_interval = 1           # print every step: you are watching the speed
+ckpt_interval = 50         # two checkpoints: enough to test a backup and a resume
+seed = 1337
+dtype = "bfloat16"
+compile = false            # the pilot measures false first, then true
+
+[model]
+block_size = 1024
+vocab_size = 50304
+n_layer = 12
+n_head = 12
+n_embd = 768
+dropout = 0.0
+bias = true

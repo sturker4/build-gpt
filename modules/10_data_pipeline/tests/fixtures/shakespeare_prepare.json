@@ -1,0 +1,81 @@
+{
+ "tiktoken_version": "0.14.0",
+ "n_docs_total": 7222,
+ "n_tokens_total": 330807,
+ "runs": [
+  {
+   "argv": [
+    "--source",
+    "shakespeare",
+    "--tokenizer",
+    "tiktoken",
+    "--shard_size",
+    "200000"
+   ],
+   "files": {
+    "shakespeare_val_000000.bin": {
+     "n_tokens": 100017,
+     "sha256": "6c904e531fd50794023366801a7bb35bd0ecaa267beae11d8c32039e561a25b2",
+     "first": 50256,
+     "last": 30
+    },
+    "shakespeare_train_000000.bin": {
+     "n_tokens": 200000,
+     "sha256": "3ca5f93fafd9bc410d34ca632241cd1e0eea14f563ab040e62d1364c4a6a0a9c",
+     "first": 50256,
+     "last": 9399
+    },
+    "shakespeare_train_000001.bin": {
+     "n_tokens": 30790,
+     "sha256": "b16461e252e2967bb7971831598a17360ee4617701e5e785ed168d5b73f99c48",
+     "first": 25,
+     "last": 198
+    }
+   },
+   "n_val_docs": 2275,
+   "n_docs": 7222
+  },
+  {
+   "argv": [
+    "--source",
+    "shakespeare",
+    "--tokenizer",
+    "tiktoken",
+    "--shard_size",
+    "10000",
+    "--val_tokens",
+    "5000",
+    "--max_tokens",
+    "30000"
+   ],
+   "files": {
+    "shakespeare_val_000000.bin": {
+     "n_tokens": 5110,
+     "sha256": "4db943dbce65734824b55f1d3fdd4e08048e203cb7740fb4f8aefd56a30037c9",
+     "first": 50256,
+     "last": 0
+    },
+    "shakespeare_train_000000.bin": {
+     "n_tokens": 10000,
+     "sha256": "fb425ccdc3e662c14ce02f9d34ab3263527098ce7e58c82d58dd1442fabfaf6f",
+     "first": 50256,
+     "last": 2504
+    },
+    "shakespeare_train_000001.bin": {
+     "n_tokens": 10000,
+     "sha256": "978135f71fc4af2e206c9a8aa53d672e89d867aa57047389a8a5c93cfe61aadd",
+     "first": 338,
+     "last": 198
+    },
+    "shakespeare_train_000002.bin": {
+     "n_tokens": 4910,
+     "sha256": "71ff618318343de50c22ef272e8e7fb19b75eebfc28d90051aad04ccddbfc394",
+     "first": 40,
+     "last": 13
+    }
+   },
+   "n_val_docs": 118,
+   "n_docs": 746
+  }
+ ]
+}

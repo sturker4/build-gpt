@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "oracle": "karpathy/minbpe BasicTokenizer",
+  "minbpe_commit": "1acefe89412b20245db5a22d2a02001e547dc602",
+  "python": "3.13.7",
+  "generated": "2026-10-13",
+  "script": "deep_learning_private/goldens_gen/m05_bpe_goldens.py",
+  "config": "BasicTokenizer().train('aaabdaaabac', vocab_size=259)"
+ },
+ "text": "aaabdaaabac",
+ "vocab_size": 259,
+ "merges": [
+  [
+   97,
+   97
+  ],
+  [
+   256,
+   97
+  ],
+  [
+   257,
+   98
+  ]
+ ],
+ "encoded": [
+  258,
+  100,
+  258,
+  97,
+  99
+ ],
+ "vocab_new_hex": {
+  "256": "6161",
+  "257": "616161",
+  "258": "61616162"
+ }
+}

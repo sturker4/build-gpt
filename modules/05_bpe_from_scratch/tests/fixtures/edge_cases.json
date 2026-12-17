@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "oracle": "karpathy/minbpe BasicTokenizer",
+  "minbpe_commit": "1acefe89412b20245db5a22d2a02001e547dc602",
+  "python": "3.13.7",
+  "generated": "2026-10-13",
+  "script": "deep_learning_private/goldens_gen/m05_bpe_goldens.py"
+ },
+ "overlap_count": {
+  "text": "bcbcaaaa",
+  "vocab_size": 257,
+  "merges": [
+   [
+    97,
+    97
+   ]
+  ]
+ },
+ "tie_first_occurrence": {
+  "text": "cdababcd",
+  "vocab_size": 257,
+  "merges": [
+   [
+    99,
+    100
+   ]
+  ]
+ },
+ "encode_left_to_right": {
+  "train_text": "aa",
+  "vocab_size": 257,
+  "merges": [
+   [
+    97,
+    97
+   ]
+  ],
+  "text": "aaaaa",
+  "ids": [
+   256,
+   256,
+   97
+  ]
+ },
+ "encode_rank_order": {
+  "train_text": "bcbcbcxabab",
+  "vocab_size": 259,
+  "merges": [
+   [
+    98,
+    99
+   ],
+   [
+    256,
+    256
+   ],
+   [
+    97,
+    98
+   ]
+  ],
+  "text": "abc",
+  "ids": [
+   97,
+   256
+  ]
+ },
+ "decode_partial_utf8": {
+  "ids": [
+   195
+  ],
+  "text": "�",
+  "ids2": [
+   104,
+   195,
+   105
+  ],
+  "text2": "h�i"
+ }
+}

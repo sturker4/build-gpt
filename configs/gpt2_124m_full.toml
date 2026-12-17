@@ -1,0 +1,35 @@
+# TEMPLATE — Module 15. Select B/compile only after measured pilot and launch approval. The real run (Module 15): GPT-2 124M trained from scratch with the
+# GPT-3-small hyperparameters used by build-nanogpt and llm.c. Do NOT run it on
+# the laptop. Values marked "pilot" are chosen in Module 15's pilot from measured GPU memory and speed.
+data_dir = "data/edufineweb_10B"
+out_dir = "checkpoints/gpt2_124m_full"
+log_dir = "logs/gpt2_124m_full"
+device = "cuda"
+
+B = 16                     # pilot: largest micro-batch that fits in GPU memory
+T = 1024
+total_batch_size = 524288  # 2**19 tokens per optimizer step (~0.5M, GPT-3 small)
+max_steps = 19073          # 19,073 * 524,288 = 9,999,745,024 processed tokens; unique train data is smaller after holding out validation
+warmup_steps = 715         # 715 * 524,288 = 375M tokens of warmup (GPT-3: 375M)
+max_lr = 6e-4
+min_lr = 6e-5
+weight_decay = 0.1
+betas = [0.9, 0.95]
+grad_clip = 1.0
+
+eval_interval = 250
+eval_batches = 20
+log_interval = 10
+ckpt_interval = 1000
+seed = 1337
+dtype = "bfloat16"         # used from Module 12 on
+compile = false            # pilot: turn on once it is shown to work on the instance
+
+[model]
+block_size = 1024
+vocab_size = 50304
+n_layer = 12
+n_head = 12
+n_embd = 768
+dropout = 0.0
+bias = true

@@ -1,0 +1,42 @@
+[project]
+name = "mygpt"
+version = "0.1.0"
+description = "A GPT-2 built from scratch in PyTorch, with the notebooks and tests used to build it."
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.8",
+    "numpy>=2.0",
+    "pytest>=8.0",
+    "regex>=2024.0",
+    "tiktoken>=0.9",
+    "safetensors>=0.5",
+    "huggingface_hub>=0.30",
+    "requests>=2.32",
+    "tqdm>=4.66",
+    "jupyterlab>=4.2",
+    "ipykernel>=6.29",
+    "nbformat>=5.10",
+    "nbconvert>=7.16",
+]
+
+[project.optional-dependencies]
+data = ["datasets>=3.0", "pyarrow>=17.0"]
+plot = ["matplotlib>=3.9"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["mygpt", "mygpt_support"]
+
+[tool.pytest.ini_options]
+testpaths = ["modules"]
+addopts = "-m 'not slow and not network and not gpu and not ddp and not optional_engine' -ra"
+markers = [
+    "optional_engine: optional M01 operator conveniences; excluded from required course checks",
+    "slow: takes more than ~30 seconds",
+    "network: downloads data or assets",
+    "gpu: requires a CUDA device",
+    "ddp: spawns multiple processes with torchrun",
+]

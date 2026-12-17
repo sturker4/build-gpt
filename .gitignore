@@ -1,0 +1,22 @@
+# data, checkpoints and logs at the repo root are never committed
+/data/
+/checkpoints/
+/logs/
+*.bin
+# ...except the tiny hand-built token files that tests read (Module 10 fixtures, ~1 KB each)
+!/modules/*/tests/fixtures/**/*.bin
+*.pt
+*.safetensors
+# ...except the small HF golden fixtures of Modules 07/08 (< 300 KB each)
+!/modules/*/tests/fixtures/**/*.pt
+# python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.ruff_cache/
+# keys
+*.pem
+# OS
+.DS_Store

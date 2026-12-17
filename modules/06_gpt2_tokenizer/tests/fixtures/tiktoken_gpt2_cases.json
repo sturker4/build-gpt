@@ -1,0 +1,2049 @@
+{
+ "meta": {
+  "generated": "2026-10-13",
+  "tiktoken_version": "0.14.0",
+  "regex_version": "2026.9.10",
+  "python": "3.13.7",
+  "openai_gpt2_commit": "9b63575ef42771a015060c964af2c3da4cf7c8ab",
+  "script": "deep_learning_private/goldens_gen/m06_tiktoken_goldens.py"
+ },
+ "cases": [
+  {
+   "text": "hello world",
+   "encode_ordinary": [
+    31373,
+    995
+   ],
+   "encode_allowed_eot": [
+    31373,
+    995
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "hello",
+    " world"
+   ]
+  },
+  {
+   "text": "helloworld",
+   "encode_ordinary": [
+    12758,
+    322,
+    1764
+   ],
+   "encode_allowed_eot": [
+    12758,
+    322,
+    1764
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "helloworld"
+   ]
+  },
+  {
+   "text": " hello world",
+   "encode_ordinary": [
+    23748,
+    995
+   ],
+   "encode_allowed_eot": [
+    23748,
+    995
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    " hello",
+    " world"
+   ]
+  },
+  {
+   "text": "Hello World",
+   "encode_ordinary": [
+    15496,
+    2159
+   ],
+   "encode_allowed_eot": [
+    15496,
+    2159
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "Hello",
+    " World"
+   ]
+  },
+  {
+   "text": "HELLO WORLD",
+   "encode_ordinary": [
+    13909,
+    3069,
+    46,
+    29564
+   ],
+   "encode_allowed_eot": [
+    13909,
+    3069,
+    46,
+    29564
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "HELLO",
+    " WORLD"
+   ]
+  },
+  {
+   "text": "The quick brown fox jumps over the lazy dog.",
+   "encode_ordinary": [
+    464,
+    2068,
+    7586,
+    21831,
+    18045,
+    625,
+    262,
+    16931,
+    3290,
+    13
+   ],
+   "encode_allowed_eot": [
+    464,
+    2068,
+    7586,
+    21831,
+    18045,
+    625,
+    262,
+    16931,
+    3290,
+    13
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "The",
+    " quick",
+    " brown",
+    " fox",
+    " jumps",
+    " over",
+    " the",
+    " lazy",
+    " dog",
+    "."
+   ]
+  },
+  {
+   "text": "a",
+   "encode_ordinary": [
+    64
+   ],
+   "encode_allowed_eot": [
+    64
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "a"
+   ]
+  },
+  {
+   "text": " ",
+   "encode_ordinary": [
+    220
+   ],
+   "encode_allowed_eot": [
+    220
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    " "
+   ]
+  },
+  {
+   "text": "",
+   "encode_ordinary": [],
+   "encode_allowed_eot": [],
+   "encode_default_raises": false,
+   "chunks": []
+  },
+  {
+   "text": "don't I'll",
+   "encode_ordinary": [
+    9099,
+    470,
+    314,
+    1183
+   ],
+   "encode_allowed_eot": [
+    9099,
+    470,
+    314,
+    1183
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "don",
+    "'t",
+    " I",
+    "'ll"
+   ]
+  },
+  {
+   "text": "I'm sure they've said we'd go, and she's right: it's what you're told.",
+   "encode_ordinary": [
+    40,
+    1101,
+    1654,
+    484,
+    1053,
+    531,
+    356,
+    1549,
+    467,
+    11,
+    290,
+    673,
+    338,
+    826,
+    25,
+    340,
+    338,
+    644,
+    345,
+    821,
+    1297,
+    13
+   ],
+   "encode_allowed_eot": [
+    40,
+    1101,
+    1654,
+    484,
+    1053,
+    531,
+    356,
+    1549,
+    467,
+    11,
+    290,
+    673,
+    338,
+    826,
+    25,
+    340,
+    338,
+    644,
+    345,
+    821,
+    1297,
+    13
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "I",
+    "'m",
+    " sure",
+    " they",
+    "'ve",
+    " said",
+    " we",
+    "'d",
+    " go",
+    ",",
+    " and",
+    " she",
+    "'s",
+    " right",
+    ":",
+    " it",
+    "'s",
+    " what",
+    " you",
+    "'re",
+    " told",
+    "."
+   ]
+  },
+  {
+   "text": "DON'T SHOUT, I'LL LISTEN",
+   "encode_ordinary": [
+    41173,
+    6,
+    51,
+    6006,
+    12425,
+    11,
+    314,
+    6,
+    3069,
+    39498,
+    1677
+   ],
+   "encode_allowed_eot": [
+    41173,
+    6,
+    51,
+    6006,
+    12425,
+    11,
+    314,
+    6,
+    3069,
+    39498,
+    1677
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "DON",
+    "'",
+    "T",
+    " SHOUT",
+    ",",
+    " I",
+    "'",
+    "LL",
+    " LISTEN"
+   ]
+  },
+  {
+   "text": "rock 'n' roll",
+   "encode_ordinary": [
+    10823,
+    705,
+    77,
+    6,
+    4836
+   ],
+   "encode_allowed_eot": [
+    10823,
+    705,
+    77,
+    6,
+    4836
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "rock",
+    " '",
+    "n",
+    "'",
+    " roll"
+   ]
+  },
+  {
+   "text": "'s 't 're 've 'm 'll 'd",
+   "encode_ordinary": [
+    338,
+    705,
+    83,
+    705,
+    260,
+    705,
+    303,
+    705,
+    76,
+    705,
+    297,
+    705,
+    67
+   ],
+   "encode_allowed_eot": [
+    338,
+    705,
+    83,
+    705,
+    260,
+    705,
+    303,
+    705,
+    76,
+    705,
+    297,
+    705,
+    67
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "'s",
+    " '",
+    "t",
+    " '",
+    "re",
+    " '",
+    "ve",
+    " '",
+    "m",
+    " '",
+    "ll",
+    " '",
+    "d"
+   ]
+  },
+  {
+   "text": "can't won't shouldn't",
+   "encode_ordinary": [
+    5171,
+    470,
+    1839,
+    470,
+    6584,
+    470
+   ],
+   "encode_allowed_eot": [
+    5171,
+    470,
+    1839,
+    470,
+    6584,
+    470
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "can",
+    "'t",
+    " won",
+    "'t",
+    " shouldn",
+    "'t"
+   ]
+  },
+  {
+   "text": "a  b",
+   "encode_ordinary": [
+    64,
+    220,
+    275
+   ],
+   "encode_allowed_eot": [
+    64,
+    220,
+    275
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "a",
+    " ",
+    " b"
+   ]
+  },
+  {
+   "text": "a   b",
+   "encode_ordinary": [
+    64,
+    220,
+    220,
+    275
+   ],
+   "encode_allowed_eot": [
+    64,
+    220,
+    220,
+    275
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "a",
+    "  ",
+    " b"
+   ]
+  },
+  {
+   "text": "word     word",
+   "encode_ordinary": [
+    4775,
+    220,
+    220,
+    220,
+    220,
+    1573
+   ],
+   "encode_allowed_eot": [
+    4775,
+    220,
+    220,
+    220,
+    220,
+    1573
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "word",
+    "    ",
+    " word"
+   ]
+  },
+  {
+   "text": "  leading spaces",
+   "encode_ordinary": [
+    220,
+    3756,
+    9029
+   ],
+   "encode_allowed_eot": [
+    220,
+    3756,
+    9029
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    " ",
+    " leading",
+    " spaces"
+   ]
+  },
+  {
+   "text": "trailing spaces   ",
+   "encode_ordinary": [
+    9535,
+    4386,
+    9029,
+    220,
+    220,
+    220
+   ],
+   "encode_allowed_eot": [
+    9535,
+    4386,
+    9029,
+    220,
+    220,
+    220
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "trailing",
+    " spaces",
+    "   "
+   ]
+  },
+  {
+   "text": "   ",
+   "encode_ordinary": [
+    220,
+    220,
+    220
+   ],
+   "encode_allowed_eot": [
+    220,
+    220,
+    220
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "   "
+   ]
+  },
+  {
+   "text": " x ",
+   "encode_ordinary": [
+    2124,
+    220
+   ],
+   "encode_allowed_eot": [
+    2124,
+    220
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    " x",
+    " "
+   ]
+  },
+  {
+   "text": "line one\nline two",
+   "encode_ordinary": [
+    1370,
+    530,
+    198,
+    1370,
+    734
+   ],
+   "encode_allowed_eot": [
+    1370,
+    530,
+    198,
+    1370,
+    734
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "line",
+    " one",
+    "\n",
+    "line",
+    " two"
+   ]
+  },
+  {
+   "text": "para one\n\npara two",
+   "encode_ordinary": [
+    1845,
+    64,
+    530,
+    198,
+    198,
+    1845,
+    64,
+    734
+   ],
+   "encode_allowed_eot": [
+    1845,
+    64,
+    530,
+    198,
+    198,
+    1845,
+    64,
+    734
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "para",
+    " one",
+    "\n",
+    "\n",
+    "para",
+    " two"
+   ]
+  },
+  {
+   "text": "x\n\n  y",
+   "encode_ordinary": [
+    87,
+    628,
+    220,
+    331
+   ],
+   "encode_allowed_eot": [
+    87,
+    628,
+    220,
+    331
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "x",
+    "\n\n ",
+    " y"
+   ]
+  },
+  {
+   "text": "tab\tseparated\tvalues",
+   "encode_ordinary": [
+    8658,
+    197,
+    25512,
+    515,
+    197,
+    27160
+   ],
+   "encode_allowed_eot": [
+    8658,
+    197,
+    25512,
+    515,
+    197,
+    27160
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "tab",
+    "\t",
+    "separated",
+    "\t",
+    "values"
+   ]
+  },
+  {
+   "text": "\t\tindented",
+   "encode_ordinary": [
+    197,
+    197,
+    521,
+    4714
+   ],
+   "encode_allowed_eot": [
+    197,
+    197,
+    521,
+    4714
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "\t",
+    "\t",
+    "indented"
+   ]
+  },
+  {
+   "text": "ends with newline\n",
+   "encode_ordinary": [
+    2412,
+    351,
+    649,
+    1370,
+    198
+   ],
+   "encode_allowed_eot": [
+    2412,
+    351,
+    649,
+    1370,
+    198
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "ends",
+    " with",
+    " newline",
+    "\n"
+   ]
+  },
+  {
+   "text": "\n",
+   "encode_ordinary": [
+    198
+   ],
+   "encode_allowed_eot": [
+    198
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "\n"
+   ]
+  },
+  {
+   "text": "\r\nwindows line\r\n",
+   "encode_ordinary": [
+    201,
+    198,
+    28457,
+    1627,
+    201,
+    198
+   ],
+   "encode_allowed_eot": [
+    201,
+    198,
+    28457,
+    1627,
+    201,
+    198
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "\r",
+    "\n",
+    "windows",
+    " line",
+    "\r\n"
+   ]
+  },
+  {
+   "text": "def f(x):\n    return x + 1\n",
+   "encode_ordinary": [
+    4299,
+    277,
+    7,
+    87,
+    2599,
+    198,
+    220,
+    220,
+    220,
+    1441,
+    2124,
+    1343,
+    352,
+    198
+   ],
+   "encode_allowed_eot": [
+    4299,
+    277,
+    7,
+    87,
+    2599,
+    198,
+    220,
+    220,
+    220,
+    1441,
+    2124,
+    1343,
+    352,
+    198
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "def",
+    " f",
+    "(",
+    "x",
+    "):",
+    "\n   ",
+    " return",
+    " x",
+    " +",
+    " 1",
+    "\n"
+   ]
+  },
+  {
+   "text": "12345 3.14",
+   "encode_ordinary": [
+    10163,
+    2231,
+    513,
+    13,
+    1415
+   ],
+   "encode_allowed_eot": [
+    10163,
+    2231,
+    513,
+    13,
+    1415
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "12345",
+    " 3",
+    ".",
+    "14"
+   ]
+  },
+  {
+   "text": "1234567890",
+   "encode_ordinary": [
+    10163,
+    2231,
+    30924,
+    3829
+   ],
+   "encode_allowed_eot": [
+    10163,
+    2231,
+    30924,
+    3829
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "1234567890"
+   ]
+  },
+  {
+   "text": "In 2024, 7 of 10 people paid $1,999.99 (or 1.5e-3 BTC).",
+   "encode_ordinary": [
+    818,
+    48609,
+    11,
+    767,
+    286,
+    838,
+    661,
+    3432,
+    720,
+    16,
+    11,
+    17032,
+    13,
+    2079,
+    357,
+    273,
+    352,
+    13,
+    20,
+    68,
+    12,
+    18,
+    14503,
+    737
+   ],
+   "encode_allowed_eot": [
+    818,
+    48609,
+    11,
+    767,
+    286,
+    838,
+    661,
+    3432,
+    720,
+    16,
+    11,
+    17032,
+    13,
+    2079,
+    357,
+    273,
+    352,
+    13,
+    20,
+    68,
+    12,
+    18,
+    14503,
+    737
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "In",
+    " 2024",
+    ",",
+    " 7",
+    " of",
+    " 10",
+    " people",
+    " paid",
+    " $",
+    "1",
+    ",",
+    "999",
+    ".",
+    "99",
+    " (",
+    "or",
+    " 1",
+    ".",
+    "5",
+    "e",
+    "-",
+    "3",
+    " BTC",
+    ")."
+   ]
+  },
+  {
+   "text": "phone: +1-555-0100",
+   "encode_ordinary": [
+    4862,
+    25,
+    1343,
+    16,
+    12,
+    31046,
+    12,
+    39103
+   ],
+   "encode_allowed_eot": [
+    4862,
+    25,
+    1343,
+    16,
+    12,
+    31046,
+    12,
+    39103
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "phone",
+    ":",
+    " +",
+    "1",
+    "-",
+    "555",
+    "-",
+    "0100"
+   ]
+  },
+  {
+   "text": "x2 = 2x",
+   "encode_ordinary": [
+    87,
+    17,
+    796,
+    362,
+    87
+   ],
+   "encode_allowed_eot": [
+    87,
+    17,
+    796,
+    362,
+    87
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "x",
+    "2",
+    " =",
+    " 2",
+    "x"
+   ]
+  },
+  {
+   "text": "hello!!!???",
+   "encode_ordinary": [
+    31373,
+    10185,
+    28358
+   ],
+   "encode_allowed_eot": [
+    31373,
+    10185,
+    28358
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "hello",
+    "!!!???"
+   ]
+  },
+  {
+   "text": "...",
+   "encode_ordinary": [
+    986
+   ],
+   "encode_allowed_eot": [
+    986
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "..."
+   ]
+  },
+  {
+   "text": "Wait... what?!",
+   "encode_ordinary": [
+    21321,
+    986,
+    644,
+    12248
+   ],
+   "encode_allowed_eot": [
+    21321,
+    986,
+    644,
+    12248
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "Wait",
+    "...",
+    " what",
+    "?!"
+   ]
+  },
+  {
+   "text": "a,b;c:d",
+   "encode_ordinary": [
+    64,
+    11,
+    65,
+    26,
+    66,
+    25,
+    67
+   ],
+   "encode_allowed_eot": [
+    64,
+    11,
+    65,
+    26,
+    66,
+    25,
+    67
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "a",
+    ",",
+    "b",
+    ";",
+    "c",
+    ":",
+    "d"
+   ]
+  },
+  {
+   "text": "(parentheses) [brackets] {braces}",
+   "encode_ordinary": [
+    7,
+    8000,
+    39815,
+    8,
+    685,
+    1671,
+    25180,
+    60,
+    1391,
+    1671,
+    2114,
+    92
+   ],
+   "encode_allowed_eot": [
+    7,
+    8000,
+    39815,
+    8,
+    685,
+    1671,
+    25180,
+    60,
+    1391,
+    1671,
+    2114,
+    92
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "(",
+    "parentheses",
+    ")",
+    " [",
+    "brackets",
+    "]",
+    " {",
+    "braces",
+    "}"
+   ]
+  },
+  {
+   "text": "email@example.com https://example.com/path?q=1&r=2",
+   "encode_ordinary": [
+    12888,
+    31,
+    20688,
+    13,
+    785,
+    3740,
+    1378,
+    20688,
+    13,
+    785,
+    14,
+    6978,
+    30,
+    80,
+    28,
+    16,
+    5,
+    81,
+    28,
+    17
+   ],
+   "encode_allowed_eot": [
+    12888,
+    31,
+    20688,
+    13,
+    785,
+    3740,
+    1378,
+    20688,
+    13,
+    785,
+    14,
+    6978,
+    30,
+    80,
+    28,
+    16,
+    5,
+    81,
+    28,
+    17
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "email",
+    "@",
+    "example",
+    ".",
+    "com",
+    " https",
+    "://",
+    "example",
+    ".",
+    "com",
+    "/",
+    "path",
+    "?",
+    "q",
+    "=",
+    "1",
+    "&",
+    "r",
+    "=",
+    "2"
+   ]
+  },
+  {
+   "text": "--- *** ___ ### @@@",
+   "encode_ordinary": [
+    6329,
+    17202,
+    46444,
+    44386,
+    2488,
+    12404
+   ],
+   "encode_allowed_eot": [
+    6329,
+    17202,
+    46444,
+    44386,
+    2488,
+    12404
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "---",
+    " ***",
+    " ___",
+    " ###",
+    " @@@"
+   ]
+  },
+  {
+   "text": "\"quoted\" and 'single'",
+   "encode_ordinary": [
+    1,
+    421,
+    5191,
+    1,
+    290,
+    705,
+    29762,
+    6
+   ],
+   "encode_allowed_eot": [
+    1,
+    421,
+    5191,
+    1,
+    290,
+    705,
+    29762,
+    6
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "\"",
+    "quoted",
+    "\"",
+    " and",
+    " '",
+    "single",
+    "'"
+   ]
+  },
+  {
+   "text": "Günaydın naïve 日本語 🙂",
+   "encode_ordinary": [
+    38,
+    9116,
+    77,
+    323,
+    67,
+    30102,
+    77,
+    41492,
+    10545,
+    245,
+    98,
+    17312,
+    105,
+    45739,
+    252,
+    32485
+   ],
+   "encode_allowed_eot": [
+    38,
+    9116,
+    77,
+    323,
+    67,
+    30102,
+    77,
+    41492,
+    10545,
+    245,
+    98,
+    17312,
+    105,
+    45739,
+    252,
+    32485
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "Günaydın",
+    " naïve",
+    " 日本語",
+    " 🙂"
+   ]
+  },
+  {
+   "text": "Günaydın, nasılsın?",
+   "encode_ordinary": [
+    38,
+    9116,
+    77,
+    323,
+    67,
+    30102,
+    77,
+    11,
+    25221,
+    30102,
+    7278,
+    30102,
+    77,
+    30
+   ],
+   "encode_allowed_eot": [
+    38,
+    9116,
+    77,
+    323,
+    67,
+    30102,
+    77,
+    11,
+    25221,
+    30102,
+    7278,
+    30102,
+    77,
+    30
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "Günaydın",
+    ",",
+    " nasılsın",
+    "?"
+   ]
+  },
+  {
+   "text": "naïve café résumé",
+   "encode_ordinary": [
+    2616,
+    38776,
+    40304,
+    40560,
+    16345,
+    2634
+   ],
+   "encode_allowed_eot": [
+    2616,
+    38776,
+    40304,
+    40560,
+    16345,
+    2634
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "naïve",
+    " café",
+    " résumé"
+   ]
+  },
+  {
+   "text": "日本語のテキスト",
+   "encode_ordinary": [
+    33768,
+    98,
+    17312,
+    105,
+    45739,
+    252,
+    5641,
+    24336,
+    25084,
+    43302
+   ],
+   "encode_allowed_eot": [
+    33768,
+    98,
+    17312,
+    105,
+    45739,
+    252,
+    5641,
+    24336,
+    25084,
+    43302
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "日本語のテキスト"
+   ]
+  },
+  {
+   "text": "🙂🙃 emoji 👍🏽",
+   "encode_ordinary": [
+    8582,
+    25081,
+    8582,
+    247,
+    225,
+    44805,
+    50169,
+    235,
+    8582,
+    237,
+    121
+   ],
+   "encode_allowed_eot": [
+    8582,
+    25081,
+    8582,
+    247,
+    225,
+    44805,
+    50169,
+    235,
+    8582,
+    237,
+    121
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "🙂🙃",
+    " emoji",
+    " 👍🏽"
+   ]
+  },
+  {
+   "text": "Ελληνικά и русский",
+   "encode_ordinary": [
+    138,
+    243,
+    39377,
+    39377,
+    138,
+    115,
+    26180,
+    29945,
+    43000,
+    138,
+    105,
+    12466,
+    116,
+    220,
+    21169,
+    35072,
+    21727,
+    21727,
+    31583,
+    18849,
+    140,
+    117
+   ],
+   "encode_allowed_eot": [
+    138,
+    243,
+    39377,
+    39377,
+    138,
+    115,
+    26180,
+    29945,
+    43000,
+    138,
+    105,
+    12466,
+    116,
+    220,
+    21169,
+    35072,
+    21727,
+    21727,
+    31583,
+    18849,
+    140,
+    117
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "Ελληνικά",
+    " и",
+    " русский"
+   ]
+  },
+  {
+   "text": "ﬁ ligature and ½ fraction",
+   "encode_ordinary": [
+    171,
+    105,
+    223,
+    26106,
+    1300,
+    290,
+    25208,
+    13390
+   ],
+   "encode_allowed_eot": [
+    171,
+    105,
+    223,
+    26106,
+    1300,
+    290,
+    25208,
+    13390
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "ﬁ",
+    " ligature",
+    " and",
+    " ½",
+    " fraction"
+   ]
+  },
+  {
+   "text": "zero​width and non breaking space",
+   "encode_ordinary": [
+    22570,
+    9525,
+    10394,
+    290,
+    1729,
+    1849,
+    13395,
+    2272
+   ],
+   "encode_allowed_eot": [
+    22570,
+    9525,
+    10394,
+    290,
+    1729,
+    1849,
+    13395,
+    2272
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "zero",
+    "​",
+    "width",
+    " and",
+    " non",
+    " ",
+    "breaking",
+    " space"
+   ]
+  },
+  {
+   "text": "١٢٣ arabic digits ٤٥",
+   "encode_ordinary": [
+    149,
+    94,
+    149,
+    95,
+    149,
+    96,
+    610,
+    397,
+    291,
+    19561,
+    18923,
+    97,
+    149,
+    98
+   ],
+   "encode_allowed_eot": [
+    149,
+    94,
+    149,
+    95,
+    149,
+    96,
+    610,
+    397,
+    291,
+    19561,
+    18923,
+    97,
+    149,
+    98
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "١٢٣",
+    " arabic",
+    " digits",
+    " ٤٥"
+   ]
+  },
+  {
+   "text": "Pneumonoultramicroscopicsilicovolcanoconiosis",
+   "encode_ordinary": [
+    47,
+    25668,
+    261,
+    25955,
+    859,
+    2500,
+    1416,
+    404,
+    873,
+    41896,
+    709,
+    349,
+    5171,
+    36221,
+    42960
+   ],
+   "encode_allowed_eot": [
+    47,
+    25668,
+    261,
+    25955,
+    859,
+    2500,
+    1416,
+    404,
+    873,
+    41896,
+    709,
+    349,
+    5171,
+    36221,
+    42960
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "Pneumonoultramicroscopicsilicovolcanoconiosis"
+   ]
+  },
+  {
+   "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "encode_ordinary": [
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794
+   ],
+   "encode_allowed_eot": [
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794,
+    24794
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   ]
+  },
+  {
+   "text": "supercalifragilisticexpialidocioussupercalifragilisticexpialidocioussupercalifragilisticexpialidocious",
+   "encode_ordinary": [
+    16668,
+    9948,
+    361,
+    22562,
+    346,
+    396,
+    501,
+    42372,
+    498,
+    312,
+    32346,
+    16668,
+    9948,
+    361,
+    22562,
+    346,
+    396,
+    501,
+    42372,
+    498,
+    312,
+    32346,
+    16668,
+    9948,
+    361,
+    22562,
+    346,
+    396,
+    501,
+    42372,
+    498,
+    312,
+    32346
+   ],
+   "encode_allowed_eot": [
+    16668,
+    9948,
+    361,
+    22562,
+    346,
+    396,
+    501,
+    42372,
+    498,
+    312,
+    32346,
+    16668,
+    9948,
+    361,
+    22562,
+    346,
+    396,
+    501,
+    42372,
+    498,
+    312,
+    32346,
+    16668,
+    9948,
+    361,
+    22562,
+    346,
+    396,
+    501,
+    42372,
+    498,
+    312,
+    32346
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "supercalifragilisticexpialidocioussupercalifragilisticexpialidocioussupercalifragilisticexpialidocious"
+   ]
+  },
+  {
+   "text": "<|endoftext|>",
+   "encode_ordinary": [
+    27,
+    91,
+    437,
+    1659,
+    5239,
+    91,
+    29
+   ],
+   "encode_allowed_eot": [
+    50256
+   ],
+   "encode_default_raises": true,
+   "chunks": [
+    "<|",
+    "endoftext",
+    "|>"
+   ]
+  },
+  {
+   "text": "Hello<|endoftext|>World",
+   "encode_ordinary": [
+    15496,
+    27,
+    91,
+    437,
+    1659,
+    5239,
+    91,
+    29,
+    10603
+   ],
+   "encode_allowed_eot": [
+    15496,
+    50256,
+    10603
+   ],
+   "encode_default_raises": true,
+   "chunks": [
+    "Hello",
+    "<|",
+    "endoftext",
+    "|>",
+    "World"
+   ]
+  },
+  {
+   "text": "first doc.<|endoftext|> second doc.",
+   "encode_ordinary": [
+    11085,
+    2205,
+    29847,
+    91,
+    437,
+    1659,
+    5239,
+    91,
+    29,
+    1218,
+    2205,
+    13
+   ],
+   "encode_allowed_eot": [
+    11085,
+    2205,
+    13,
+    50256,
+    1218,
+    2205,
+    13
+   ],
+   "encode_default_raises": true,
+   "chunks": [
+    "first",
+    " doc",
+    ".<|",
+    "endoftext",
+    "|>",
+    " second",
+    " doc",
+    "."
+   ]
+  },
+  {
+   "text": "<|endoftext|><|endoftext|>",
+   "encode_ordinary": [
+    27,
+    91,
+    437,
+    1659,
+    5239,
+    91,
+    6927,
+    91,
+    437,
+    1659,
+    5239,
+    91,
+    29
+   ],
+   "encode_allowed_eot": [
+    50256,
+    50256
+   ],
+   "encode_default_raises": true,
+   "chunks": [
+    "<|",
+    "endoftext",
+    "|><|",
+    "endoftext",
+    "|>"
+   ]
+  },
+  {
+   "text": "almost <|endoftext| but not quite",
+   "encode_ordinary": [
+    28177,
+    1279,
+    91,
+    437,
+    1659,
+    5239,
+    91,
+    475,
+    407,
+    2407
+   ],
+   "encode_allowed_eot": [
+    28177,
+    1279,
+    91,
+    437,
+    1659,
+    5239,
+    91,
+    475,
+    407,
+    2407
+   ],
+   "encode_default_raises": false,
+   "chunks": [
+    "almost",
+    " <|",
+    "endoftext",
+    "|",
+    " but",
+    " not",
+    " quite"
+   ]
+  }
+ ],
+ "partial_decode": [
+  {
+   "source_text": "🙂",
+   "ids": [
+    8582
+   ],
+   "decoded": "�"
+  },
+  {
+   "source_text": "🙂",
+   "ids": [
+    8582,
+    25081
+   ],
+   "decoded": "🙂"
+  },
+  {
+   "source_text": "日",
+   "ids": [
+    33768
+   ],
+   "decoded": "�"
+  },
+  {
+   "source_text": "日",
+   "ids": [
+    33768,
+    98
+   ],
+   "decoded": "日"
+  },
+  {
+   "source_text": "é",
+   "ids": [
+    2634
+   ],
+   "decoded": "é"
+  },
+  {
+   "source_text": "naïve",
+   "ids": [
+    2616
+   ],
+   "decoded": "na"
+  },
+  {
+   "source_text": "naïve",
+   "ids": [
+    2616,
+    38776
+   ],
+   "decoded": "naïve"
+  }
+ ],
+ "chunks": {
+  "hello world": [
+   "hello",
+   " world"
+  ],
+  "don't I'll": [
+   "don",
+   "'t",
+   " I",
+   "'ll"
+  ],
+  "a   b": [
+   "a",
+   "  ",
+   " b"
+  ],
+  "x\n\n  y": [
+   "x",
+   "\n\n ",
+   " y"
+  ],
+  "12345 3.14": [
+   "12345",
+   " 3",
+   ".",
+   "14"
+  ],
+  "hello!!!???": [
+   "hello",
+   "!!!???"
+  ],
+  "Günaydın naïve 日本語 🙂": [
+   "Günaydın",
+   " naïve",
+   " 日本語",
+   " 🙂"
+  ]
+ }
+}
