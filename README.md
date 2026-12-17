@@ -6,7 +6,7 @@ files so you can build it yourself.
 
 You can also find my implementation built using the first versions of the notebooks published, 
 made by claude. All of the code is written by me (besides a couple lines where I was too lazy, 
-and frustrated, and asked claude to put em' down lol), and the noteobooks are created so that 
+and frustrated, and asked claude to put 'em down lol), and the noteobooks are created so that 
 you can do the same!
 
 It goes from "what is a tensor?" to a model you pretrain on real data: a scalar autograd
