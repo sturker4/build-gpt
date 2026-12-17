@@ -4,10 +4,19 @@ A GPT-2 (124M) built from scratch in PyTorch, together with the course material 
 build it: one notebook per topic, the tests that check each piece, and empty starter
 files so you can build it yourself.
 
+You can also find my implementation built using the first versions of the notebooks published, 
+made by claude. All of the code is written by me (besides a couple lines where I was too lazy, 
+and frustrated, and asked claude to put em' down lol), and the noteobooks are created so that 
+you can do the same!
+
 It goes from "what is a tensor?" to a model you pretrain on real data: a scalar autograd
 engine, a bigram model, an MLP with hand-written backpropagation, a BPE tokenizer, causal
 self-attention, the full GPT-2 model, a data pipeline, a training loop with checkpoints
 and mixed precision, and multi-GPU training.
+
+I will keep updating this repo first with fine tuning and some RL to make it a chatbot, 
+and then add a bigger model with more additions from more recent papers (reasoning, 
+mixture of experts, rotary positions, RMSNorm etc.)
 
 The course follows Andrej Karpathy's
 [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) lectures and
