@@ -26,19 +26,3 @@ import torch
 from torch import Tensor
 from mygpt.foundations.tensors import one_hot, softmax
 # Write your code below this line.
-def bigram_loss_and_grad(W: Tensor, xs: Tensor, ys: Tensor):
-  xenc = one_hot(xs, W.shape[0]).to(W.dtype)
-  yenc = one_hot(ys, W.shape[0]).to(W.dtype)
-  
-  logits = xenc @ W
-  probs = softmax(logits, dim=1)
-  idx = torch.arange(len(ys))
-  real_prob = probs[idx, ys]
-
-  loss = -real_prob.log().sum() / len(ys)
-
-  dlogits = (probs - yenc) / len(xs)
-  dW = xenc.T @ dlogits
-
-  return loss, dW
-

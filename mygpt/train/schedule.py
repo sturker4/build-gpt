@@ -31,13 +31,3 @@ Allowed: math.
 import math
 
 # Write your code below this line.
-
-def get_lr(step, cfg):
-  max_lr = cfg.max_lr
-  r = (step - cfg.warmup_steps) / (cfg.max_steps - cfg.warmup_steps)
-  if step <= cfg.warmup_steps-1:
-    return max_lr*(step+1)/cfg.warmup_steps
-  elif cfg.max_steps > step > cfg.warmup_steps-1:
-    return cfg.min_lr + (max_lr - cfg.min_lr)*(0.5 * (1 + math.cos(math.pi * r)))
-  else:
-    return cfg.min_lr

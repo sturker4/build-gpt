@@ -22,14 +22,3 @@ param_groups(model: torch.nn.Module, weight_decay: float) -> list[dict]
 import torch
 
 # Write your code below this line.
-
-def param_groups(model: torch.nn.Module, weight_decay: float):
-  out_2d = {"params":[], "weight_decay": weight_decay}
-  out_1d = {"params":[], "weight_decay": 0.0}
-  for _, parameter in model.named_parameters():
-    if parameter.requires_grad == True and parameter.dim() > 1:
-      out_2d["params"] += [parameter]
-    elif parameter.requires_grad == True:
-      out_1d["params"] += [parameter]
-
-  return [out_2d, out_1d]

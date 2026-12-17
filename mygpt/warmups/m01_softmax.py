@@ -25,11 +25,3 @@ Example:
 import torch
 
 # Write your code below this line.
-
-from torch import Tensor
-
-def softmax(tokens: Tensor, dim: int):
-    tokens_shifted = tokens - tokens.max(dim=dim, keepdim=True).values
-    exps = torch.exp(tokens_shifted)
-    final = exps / exps.sum(dim=dim, keepdim=True)
-    return final

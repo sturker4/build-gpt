@@ -21,19 +21,3 @@ CONTRACT
 from __future__ import annotations
 
 # Write your code below this line.
-
-def merge(ids: list[int], pair: tuple[int, int], idx: int):
-  newlst = []
-  count = 0
-  ids1 = list(ids) + [-1]
-  pairs = list(zip(ids1, ids1[1:]))
-  while count < len(ids1) - 1:
-    if pairs[count] == pair:
-      newlst.append(idx)
-      count += 2
-    else:
-      newlst.append(pairs[count][0])
-      count += 1
-  
-  return newlst
-

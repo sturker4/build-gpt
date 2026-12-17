@@ -22,16 +22,3 @@ get_batch(tokens: Tensor, block_size: int, batch_size: int, generator: torch.Gen
 import torch
 from torch import Tensor
 # Write your code below this line.
-
-def get_batch(tokens: Tensor, block_size: int, batch_size: int, generator: torch.Generator):
-  token_len = len(tokens)
-  rng = token_len - block_size
-  lstx = []
-  lsty = []
-  
-  for _ in range(batch_size):
-    start = torch.randint(0, rng, (1,), generator=generator).item() 
-    lstx.append(tokens[start:start+block_size])
-    lsty.append(tokens[start+1:start+block_size+1])
-
-  return torch.stack(lstx), torch.stack(lsty)

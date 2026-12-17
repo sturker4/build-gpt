@@ -118,10 +118,7 @@ def one_hot(idx: Tensor, num_classes: int) -> Tensor:
     Shapes:
         ``(N,)`` int64 -> ``(N, V)`` float32
     """
-    z = torch.zeros(len(idx), num_classes)
-    a = torch.arange(len(idx))
-    z[a,idx] = 1
-    return z
+    raise NotImplementedError("M00: write one_hot")
 
 
 def softmax(x: Tensor, dim: int) -> Tensor:
@@ -147,11 +144,7 @@ def softmax(x: Tensor, dim: int) -> Tensor:
     Shapes:
         same in, same out
     """
-    themax = x.max(dim=dim, keepdim=True).values
-    reduced = x - themax
-    exp = torch.exp(reduced)
-    final = exp / exp.sum(dim=dim, keepdim=True)
-    return final
+    raise NotImplementedError("M00: write softmax")
 
 
 def cross_entropy(logits: Tensor, targets: Tensor) -> Tensor:
@@ -182,10 +175,7 @@ def cross_entropy(logits: Tensor, targets: Tensor) -> Tensor:
         fine here. notebook §"Cross-entropy" explains why real training code computes
         log-probabilities more carefully.
     """
-    softs = softmax(logits, -1)
-    losses = -torch.log(softs[torch.arange(len(targets)), targets])
-    print(losses)
-    return torch.mean(losses)
+    raise NotImplementedError("M00: write cross_entropy")
 
 def get_batch(
     tokens: Tensor, block_size: int, batch_size: int, generator: torch.Generator
@@ -219,8 +209,5 @@ def get_batch(
     Shapes:
         ``(L,)`` int64 -> ``(B, T)`` int64, ``(B, T)`` int64
     """
-    idx = torch.randint(0, len(tokens) - block_size, (batch_size,), generator=generator)
-    x = torch.stack([tokens[i : i + block_size] for i in idx])
-    y = torch.stack([tokens[i+1 : i + block_size + 1] for i in idx])
-    return x, y
+    raise NotImplementedError("M00: write get_batch")
 

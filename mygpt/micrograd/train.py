@@ -48,29 +48,3 @@ from mygpt.micrograd.engine import Value
 from mygpt.micrograd.nn import MLP
 
 # Write your code below this line.
-
-
-def train_classifier(model, X, y, steps, lr):
-    losses = []
-    data = [[Value(val) for val in feature] for feature in X]
-    labels = [Value(-val) for val in y]
-    for _ in range(steps):
-      s = [model(datap) for datap in data]
-      errors =[Value(1) + si*yi for si, yi in zip(s, labels)]
-      loss = sum([error.relu() for error in errors], Value(0)) * Value(1/len(y))
-      model.zero_grad()
-      loss.backward()
-      for p in model.parameters():
-        p.data -= lr * p.grad
-
-      losses.append(loss.data)
-    return losses
-
-def accuracy(model, X, y):
-    data = [[Value(val) for val in feature] for feature in X]
-    s = [model(datap) for datap in data]
-    print(s)
-    loss = [1 if ((pred.data*label > 0) or (pred.data == 0 and label <= 0)) else -1 for pred, label in zip(s, y) ]
-    print(loss)
-    percent = (sum(loss) + len(loss)) / (2*len(loss))
-    return percent

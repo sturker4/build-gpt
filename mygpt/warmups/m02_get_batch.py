@@ -22,10 +22,3 @@ import torch
 from torch import Tensor
 
 # Write your code below this line.
-generator = torch.Generator().manual_seed(42)
-
-def get_batch(tokens: Tensor, block_size: int, batch_size: int, generator: torch.Generator):
-  pos = torch.randint(len(tokens) - block_size, (batch_size,), generator=generator)
-  x = torch.stack([tokens[i : i + block_size] for i in pos])
-  y = torch.stack([tokens[i + 1 : i + block_size + 1] for i in pos])
-  return x, y

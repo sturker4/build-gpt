@@ -26,18 +26,3 @@ import torch
 import torch.nn as nn
 
 # Write your code below this line.
-
-class LayerNorm(nn.Module):
-  def __init__(self, ndim: int, bias: bool = True, eps: float = 1e-5):
-    super().__init__()
-    self.weight = nn.Parameter(torch.ones(ndim))
-    self.bias = nn.Parameter(torch.zeros(ndim)) if bias else None
-    self.eps = eps
-    self.isbias = bias
-
-  def forward(self, x):
-    mean = x.mean(-1, keepdim=True)
-    var = x.var(-1, correction=0, keepdim=True)
-
-    normed = (x-mean)/torch.sqrt(var + self.eps)
-    return normed * self.weight + self.bias if self.isbias else normed * self.weight

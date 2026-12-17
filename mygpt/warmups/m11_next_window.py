@@ -27,13 +27,3 @@ next_window(tokens: Tensor, position: int, B: int, T: int) -> tuple[Tensor, Tens
 import torch
 
 # Write your code below this line.
-
-def next_window(tokens, position, B, T):
-  if position + B*T+1 > len(tokens):
-    raise ValueError 
-  xs = tokens[position:position+B*T].view(B, T)
-  ys = tokens[position+1:position+B*T+1].view(B, T)
-  position += B*T
-  if position + B*T+1 > len(tokens):
-    position = 0 
-  return xs, ys, position

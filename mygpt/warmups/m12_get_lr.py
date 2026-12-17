@@ -27,12 +27,3 @@ get_lr(step: int, warmup_steps: int, max_steps: int, max_lr: float, min_lr: floa
 import math
 
 # Write your code below this line.
-
-def get_lr(step: int, warmup_steps: int, max_steps: int, max_lr: float, min_lr: float):
-  r = (step - warmup_steps) / (max_steps - warmup_steps)
-  if step < warmup_steps:
-    return max_lr * (step+1)/(warmup_steps)
-  elif step < max_steps:
-    return min_lr + (0.5 * (1 + math.cos(math.pi * r)))*(max_lr-min_lr)
-  else:
-    return min_lr

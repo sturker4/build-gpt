@@ -27,13 +27,3 @@ import torch
 import torch.nn as nn
 
 # Write your code below this line.
-
-class Linear(nn.Module):
-  
-  def __init__(self, fan_in, fan_out, bias = True):
-    super().__init__()
-    self.weight = nn.Parameter(torch.randn(fan_in, fan_out) / math.sqrt(fan_in))
-    self.bias = nn.Parameter(torch.zeros(fan_out)) if bias else None
-  
-  def forward(self, x):
-    return x @ self.weight if self.bias is None else (x @ self.weight + self.bias)

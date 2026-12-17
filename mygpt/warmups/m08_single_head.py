@@ -27,9 +27,3 @@ import torch
 import torch.nn.functional as F
 
 # Write your code below this line.
-
-def causal_attention_single_head(q, k, v):
-  S = (q @ k.transpose(1, 2)) / math.sqrt(q.shape[2])
-  mask = ~torch.tril(torch.ones((S.shape[-1], S.shape[-1]), dtype=torch.bool))
-  weights = F.softmax(S.masked_fill(mask, float('-inf')), -1)
-  return weights @ v

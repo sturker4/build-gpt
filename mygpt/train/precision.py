@@ -59,26 +59,3 @@ import contextlib
 import torch
 
 # Write your code below this line.
-
-def round_to_bf16(x: Tensor) -> Tensor:
-  if not x.dtype == torch.float32:
-    raise TypeError
-
-  bits = x.view(torch.int32)
-  bits = bits + 0x7FFF + ((bits >> 16) & 1)
-  bits = bits & -65536
-
-  return bits.view(torch.float32)
-
-def autocast_ctx(device: str, dtype: str):
-  if dtype == "float32":
-      return contextlib.nullcontext()
-  if dtype == "bfloat16":
-      return torch.autocast(device_type=torch.device(device).type, dtype=torch.bfloat16)
-  raise ValueError(f'dtype must be "float32" or "bfloat16", got {dtype!r}')
-
-def configure_matmul_precision(device: str):
-  if torch.device(device).type == "cuda":
-    torch.set_float32_matmul_precision("high")
-  
-  return torch.get_float32_matmul_precision()

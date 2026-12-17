@@ -32,27 +32,3 @@ Do not launch anything from this function. Allowed: Python arithmetic and math.
 import math
 
 # Write your code below this line.
-def plan_run(token_budget, total_batch_size, B, T, world_size, tokens_per_sec, hourly_usd, overhead_fraction=0.2):
-  ints = {"token_budget": token_budget, "total_batch_size": total_batch_size, "B": B, "T": T, "world_size": world_size}
-  for name, value in ints.items():
-    if type(value) is not int or value <= 0:
-      raise ValueError(f"{name} must be a positive int, got {value!r}")
-  floats = {"tokens_per_sec": tokens_per_sec, "hourly_usd": hourly_usd, "overhead_fraction": overhead_fraction}
-  for name, value in floats.items():
-    if type(value) not in (int, float) or not math.isfinite(value) or value < 0:
-      raise ValueError(f"{name} must be a finite number >= 0, got {value!r}")
-  if tokens_per_sec == 0:
-    raise ValueError("tokens_per_sec must be > 0")
-  if total_batch_size % (B * T * world_size) != 0:
-    raise ValueError(f"total_batch_size {total_batch_size} is not divisible by B*T*world_size = {B * T * world_size}")
-  if token_budget < total_batch_size:
-    raise ValueError(f"token_budget {token_budget} does not cover one optimizer step of {total_batch_size} tokens")
-
-  grad_accum = total_batch_size // (B * T * world_size)
-  max_steps = token_budget // total_batch_size
-  trained_tokens = max_steps * total_batch_size
-  training_hours = trained_tokens / tokens_per_sec / 3600
-  planned_hours = training_hours * (1 + overhead_fraction)
-  compute_usd = planned_hours * hourly_usd
-  return {"grad_accum": grad_accum, "max_steps": max_steps, "trained_tokens": trained_tokens,
-          "training_hours": float(training_hours), "planned_hours": float(planned_hours), "compute_usd": float(compute_usd)}

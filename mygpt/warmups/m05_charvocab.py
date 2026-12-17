@@ -30,21 +30,3 @@ CONTRACT
 from __future__ import annotations
 
 # Write your code below this line.
-
-class CharVocab:
-  def __init__(self, text):
-    self.stoi = {}
-    self.itos = {}
-
-    for idx, char in enumerate(sorted(set(text))):
-      self.stoi[char] = idx
-      self.itos[idx] = char
-
-  def encode(self, s):
-    return [self.stoi[char] for char in s]
-
-  def decode(self, ids):
-    return "".join(self.itos[idx] for idx in ids)
-
-  def __len__(self):
-    return len(self.stoi)

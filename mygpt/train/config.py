@@ -71,36 +71,3 @@ except ImportError as _err:
     ) from None
 
 # Write your code below this line.
-@dataclass
-class TrainConfig:
-  model: GPTConfig
-  data_dir: str
-  out_dir: str
-  B: int = 16
-  T: int = 1024
-  total_batch_size: int = 524288
-  max_steps: int = 19073
-  warmup_steps: int = 715
-  max_lr: float = 6e-4
-  min_lr: float = 6e-5
-  weight_decay: float = 0.1
-  betas: tuple[float, float] = (0.9, 0.95)
-  grad_clip: float = 1.0
-  eval_interval: int = 250
-  eval_batches: int = 20
-  log_interval: int = 10
-  ckpt_interval: int = 1000
-  seed: int = 1337
-  dtype: str = "float32"
-  compile: bool = False
-  log_dir: str = "logs/run"
-  device: str = "auto"
-
-def load_config(path: str | Path):
-  toml = tomllib.load(open(path, "rb"))
-  if toml["betas"] is not None:
-    toml["betas"] = tuple(toml["betas"])
-  if toml["model"] is None:
-    raise KeyError
-  toml["model"] = GPTConfig(**toml["model"])
-  return TrainConfig(**toml)

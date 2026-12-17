@@ -31,5 +31,3 @@ differentiation in any form.
 import torch
 
 # Write your code below this line.
-def tanh_backward(dh, h):
-  return dh * (1-h**2)
